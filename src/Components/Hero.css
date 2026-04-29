@@ -1,0 +1,149 @@
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;        
+  padding: 48px 24px 0;
+  background-color: #f0f4ee; 
+}
+
+.social-proof-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.avatar-group {
+  display: flex;
+  align-items: center;
+}
+
+.avatar-group img {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  border: 2px solid #f0f4ee;   
+  margin-left: -10px;
+}
+
+.avatar-group img:first-child {
+  margin-left: 0;
+}
+
+.avatar-more {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid #d4ddd2;
+  background: #e2e8e0;
+  margin-left: -10px;
+  z-index: 1;
+}
+
+.avatar-more span {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.45);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.trusted-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #3a4a38;
+  letter-spacing: 0.01em;
+}
+
+.headline {
+  font-family: 'nueuFont', 'nueuFont Fallback', sans-serif;
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1.05;
+  color: #253612;
+  letter-spacing: -1.5px;
+  text-align: center;
+  max-width: 760px;
+  margin: 0;
+  animation: fadeInUp 0.5s ease 0.1s both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.subheading {
+  margin: 20px auto 0;        
+  max-width: 448px;           
+  padding: 0 16px;            
+  text-align: center;
+  font-size: 18px;            
+  color: #1F1F1F99;
+  line-height: 1.6;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 32px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .button-container {
+    flex-direction: row;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 10px 16px;
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 500;
+
+  color: white;
+  background-color: #253612; /* primary */
+  border-radius: 999px;
+  text-decoration: none;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1a1a1a;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.phoneWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  animation: fadeInUp 0.8s ease 0.4s both;
+  margin-top : 30px;
+}

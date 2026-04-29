@@ -1,0 +1,97 @@
+.navbar {
+  position: sticky;
+  top: 0;
+
+  display: flex;
+  align-items: center;
+
+  height: 70px;
+  padding: 0 24px;
+
+  background: rgba(245, 245, 238, 0.92);
+  backdrop-filter: blur(12px);
+
+  border-bottom: none; 
+
+  position: relative;
+}
+.logo {
+  height: 48px;   
+  width: auto;
+  flex-shrink: 0; 
+}
+
+.navLinks {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%); 
+
+  display: flex;
+  gap: 20px;
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+    position : relative;
+}
+
+.navLink {
+  text-decoration: none;   
+  color: #404040;
+  font-size: 16px;
+  font-weight: 500;
+
+  padding: 8px 12px;
+  border-radius: 8px;
+
+  transition: 0.2s ease;
+}
+
+.navActions {
+  display : flex;
+  margin-left : auto;
+  align-items : center;
+  gap : 8px;
+  flex-shrink : 0;
+}
+
+.sign-in {
+  color: #000000; 
+  margin-right: 16px; 
+  cursor: pointer;
+  position: relative;
+  z-index: 40;
+  text-decoration: none;
+}
+
+.get-olive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; 
+  
+  padding: 12px 24px; 
+  font-size: 16px; 
+  font-family: sans-serif; 
+  font-weight: 500;
+
+  border-radius: 9999px; 
+  white-space: nowrap;
+
+  background-color: #253612; 
+  color: #ffffff; 
+
+  cursor: pointer;
+  position: relative;
+  z-index: 50;
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+
+  transition: all 0.2s ease-in-out;
+  border: none;
+  outline: none;
+  text-decoration: none;
+}
